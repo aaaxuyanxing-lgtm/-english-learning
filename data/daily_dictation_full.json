@@ -1,0 +1,3612 @@
+{
+  "title": "Daily Dictation - Coach Shane",
+  "description": "每日听写练习 (1-400全)",
+  "levels": {
+    "blue": "初级 (Beginner)",
+    "green": "中级 (Intermediate)",
+    "red": "高级 (Advanced)"
+  },
+  "totalEpisodes": 400,
+  "episodes": [
+    {
+      "id": 1,
+      "title": "DD1 - Daily Dictation 1",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 1,
+      "hint": "第1期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 2,
+      "title": "DD2 - Daily Dictation 2",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 2,
+      "hint": "第2期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 3,
+      "title": "DD3 - Daily Dictation 3",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 3,
+      "hint": "第3期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 4,
+      "title": "DD4 - Daily Dictation 4",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 4,
+      "hint": "第4期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 5,
+      "title": "DD5 - Daily Dictation 5",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 5,
+      "hint": "第5期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 6,
+      "title": "DD6 - Daily Dictation 6",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 6,
+      "hint": "第6期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 7,
+      "title": "DD7 - Daily Dictation 7",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 7,
+      "hint": "第7期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 8,
+      "title": "DD8 - Daily Dictation 8",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 8,
+      "hint": "第8期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 9,
+      "title": "DD9 - Daily Dictation 9",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 9,
+      "hint": "第9期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 10,
+      "title": "DD10 - Daily Dictation 10",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 10,
+      "hint": "第10期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 11,
+      "title": "DD11 - Daily Dictation 11",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 11,
+      "hint": "第11期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 12,
+      "title": "DD12 - Daily Dictation 12",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 12,
+      "hint": "第12期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 13,
+      "title": "DD13 - Daily Dictation 13",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 13,
+      "hint": "第13期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 14,
+      "title": "DD14 - Daily Dictation 14",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 14,
+      "hint": "第14期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 15,
+      "title": "DD15 - Daily Dictation 15",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 15,
+      "hint": "第15期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 16,
+      "title": "DD16 - Daily Dictation 16",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 16,
+      "hint": "第16期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 17,
+      "title": "DD17 - Daily Dictation 17",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 17,
+      "hint": "第17期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 18,
+      "title": "DD18 - Daily Dictation 18",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 18,
+      "hint": "第18期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 19,
+      "title": "DD19 - Daily Dictation 19",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 19,
+      "hint": "第19期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 20,
+      "title": "DD20 - Daily Dictation 20",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 20,
+      "hint": "第20期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 21,
+      "title": "DD21 - Daily Dictation 21",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 21,
+      "hint": "第21期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 22,
+      "title": "DD22 - Daily Dictation 22",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 22,
+      "hint": "第22期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 23,
+      "title": "DD23 - Daily Dictation 23",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 23,
+      "hint": "第23期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 24,
+      "title": "DD24 - Daily Dictation 24",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 24,
+      "hint": "第24期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 25,
+      "title": "DD25 - Daily Dictation 25",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 25,
+      "hint": "第25期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 26,
+      "title": "DD26 - Daily Dictation 26",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 26,
+      "hint": "第26期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 27,
+      "title": "DD27 - Daily Dictation 27",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 27,
+      "hint": "第27期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 28,
+      "title": "DD28 - Daily Dictation 28",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 28,
+      "hint": "第28期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 29,
+      "title": "DD29 - Daily Dictation 29",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 29,
+      "hint": "第29期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 30,
+      "title": "DD30 - Daily Dictation 30",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 30,
+      "hint": "第30期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 31,
+      "title": "DD31 - Daily Dictation 31",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 31,
+      "hint": "第31期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 32,
+      "title": "DD32 - Daily Dictation 32",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 32,
+      "hint": "第32期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 33,
+      "title": "DD33 - Daily Dictation 33",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 33,
+      "hint": "第33期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 34,
+      "title": "DD34 - Daily Dictation 34",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 34,
+      "hint": "第34期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 35,
+      "title": "DD35 - Daily Dictation 35",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 35,
+      "hint": "第35期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 36,
+      "title": "DD36 - Daily Dictation 36",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 36,
+      "hint": "第36期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 37,
+      "title": "DD37 - Daily Dictation 37",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 37,
+      "hint": "第37期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 38,
+      "title": "DD38 - Daily Dictation 38",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 38,
+      "hint": "第38期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 39,
+      "title": "DD39 - Daily Dictation 39",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 39,
+      "hint": "第39期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 40,
+      "title": "DD40 - Daily Dictation 40",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 40,
+      "hint": "第40期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 41,
+      "title": "DD41 - Daily Dictation 41",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 41,
+      "hint": "第41期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 42,
+      "title": "DD42 - Daily Dictation 42",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 42,
+      "hint": "第42期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 43,
+      "title": "DD43 - Daily Dictation 43",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 43,
+      "hint": "第43期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 44,
+      "title": "DD44 - Daily Dictation 44",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 44,
+      "hint": "第44期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 45,
+      "title": "DD45 - Daily Dictation 45",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 45,
+      "hint": "第45期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 46,
+      "title": "DD46 - Daily Dictation 46",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 46,
+      "hint": "第46期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 47,
+      "title": "DD47 - Daily Dictation 47",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 47,
+      "hint": "第47期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 48,
+      "title": "DD48 - Daily Dictation 48",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 48,
+      "hint": "第48期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 49,
+      "title": "DD49 - Daily Dictation 49",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 49,
+      "hint": "第49期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 50,
+      "title": "DD50 - Daily Dictation 50",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 50,
+      "hint": "第50期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 51,
+      "title": "DD51 - Daily Dictation 51",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 51,
+      "hint": "第51期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 52,
+      "title": "DD52 - Daily Dictation 52",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 52,
+      "hint": "第52期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 53,
+      "title": "DD53 - Daily Dictation 53",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 53,
+      "hint": "第53期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 54,
+      "title": "DD54 - Daily Dictation 54",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 54,
+      "hint": "第54期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 55,
+      "title": "DD55 - Daily Dictation 55",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 55,
+      "hint": "第55期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 56,
+      "title": "DD56 - Daily Dictation 56",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 56,
+      "hint": "第56期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 57,
+      "title": "DD57 - Daily Dictation 57",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 57,
+      "hint": "第57期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 58,
+      "title": "DD58 - Daily Dictation 58",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 58,
+      "hint": "第58期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 59,
+      "title": "DD59 - Daily Dictation 59",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 59,
+      "hint": "第59期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 60,
+      "title": "DD60 - Daily Dictation 60",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 60,
+      "hint": "第60期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 61,
+      "title": "DD61 - Daily Dictation 61",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 61,
+      "hint": "第61期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 62,
+      "title": "DD62 - Daily Dictation 62",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 62,
+      "hint": "第62期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 63,
+      "title": "DD63 - Daily Dictation 63",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 63,
+      "hint": "第63期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 64,
+      "title": "DD64 - Daily Dictation 64",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 64,
+      "hint": "第64期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 65,
+      "title": "DD65 - Daily Dictation 65",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 65,
+      "hint": "第65期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 66,
+      "title": "DD66 - Daily Dictation 66",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 66,
+      "hint": "第66期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 67,
+      "title": "DD67 - Daily Dictation 67",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 67,
+      "hint": "第67期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 68,
+      "title": "DD68 - Daily Dictation 68",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 68,
+      "hint": "第68期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 69,
+      "title": "DD69 - Daily Dictation 69",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 69,
+      "hint": "第69期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 70,
+      "title": "DD70 - Daily Dictation 70",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 70,
+      "hint": "第70期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 71,
+      "title": "DD71 - Daily Dictation 71",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 71,
+      "hint": "第71期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 72,
+      "title": "DD72 - Daily Dictation 72",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 72,
+      "hint": "第72期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 73,
+      "title": "DD73 - Daily Dictation 73",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 73,
+      "hint": "第73期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 74,
+      "title": "DD74 - Daily Dictation 74",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 74,
+      "hint": "第74期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 75,
+      "title": "DD75 - Daily Dictation 75",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 75,
+      "hint": "第75期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 76,
+      "title": "DD76 - Daily Dictation 76",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 76,
+      "hint": "第76期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 77,
+      "title": "DD77 - Daily Dictation 77",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 77,
+      "hint": "第77期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 78,
+      "title": "DD78 - Daily Dictation 78",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 78,
+      "hint": "第78期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 79,
+      "title": "DD79 - Daily Dictation 79",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 79,
+      "hint": "第79期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 80,
+      "title": "DD80 - Daily Dictation 80",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 80,
+      "hint": "第80期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 81,
+      "title": "DD81 - Daily Dictation 81",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 81,
+      "hint": "第81期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 82,
+      "title": "DD82 - Daily Dictation 82",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 82,
+      "hint": "第82期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 83,
+      "title": "DD83 - Daily Dictation 83",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 83,
+      "hint": "第83期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 84,
+      "title": "DD84 - Daily Dictation 84",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 84,
+      "hint": "第84期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 85,
+      "title": "DD85 - Daily Dictation 85",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 85,
+      "hint": "第85期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 86,
+      "title": "DD86 - Daily Dictation 86",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 86,
+      "hint": "第86期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 87,
+      "title": "DD87 - Daily Dictation 87",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 87,
+      "hint": "第87期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 88,
+      "title": "DD88 - Daily Dictation 88",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 88,
+      "hint": "第88期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 89,
+      "title": "DD89 - Daily Dictation 89",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 89,
+      "hint": "第89期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 90,
+      "title": "DD90 - Daily Dictation 90",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 90,
+      "hint": "第90期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 91,
+      "title": "DD91 - Daily Dictation 91",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 91,
+      "hint": "第91期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 92,
+      "title": "DD92 - Daily Dictation 92",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 92,
+      "hint": "第92期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 93,
+      "title": "DD93 - Daily Dictation 93",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 93,
+      "hint": "第93期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 94,
+      "title": "DD94 - Daily Dictation 94",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 94,
+      "hint": "第94期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 95,
+      "title": "DD95 - Daily Dictation 95",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 95,
+      "hint": "第95期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 96,
+      "title": "DD96 - Daily Dictation 96",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 96,
+      "hint": "第96期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 97,
+      "title": "DD97 - Daily Dictation 97",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 97,
+      "hint": "第97期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 98,
+      "title": "DD98 - Daily Dictation 98",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 98,
+      "hint": "第98期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 99,
+      "title": "DD99 - Daily Dictation 99",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 99,
+      "hint": "第99期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 100,
+      "title": "DD100 - Daily Dictation 100",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 100,
+      "hint": "第100期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 101,
+      "title": "DD101 - Daily Dictation 101",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 101,
+      "hint": "第101期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 102,
+      "title": "DD102 - Daily Dictation 102",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 102,
+      "hint": "第102期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 103,
+      "title": "DD103 - Daily Dictation 103",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 103,
+      "hint": "第103期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 104,
+      "title": "DD104 - Daily Dictation 104",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 104,
+      "hint": "第104期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 105,
+      "title": "DD105 - Daily Dictation 105",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 105,
+      "hint": "第105期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 106,
+      "title": "DD106 - Daily Dictation 106",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 106,
+      "hint": "第106期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 107,
+      "title": "DD107 - Daily Dictation 107",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 107,
+      "hint": "第107期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 108,
+      "title": "DD108 - Daily Dictation 108",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 108,
+      "hint": "第108期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 109,
+      "title": "DD109 - Daily Dictation 109",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 109,
+      "hint": "第109期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 110,
+      "title": "DD110 - Daily Dictation 110",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 110,
+      "hint": "第110期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 111,
+      "title": "DD111 - Daily Dictation 111",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 111,
+      "hint": "第111期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 112,
+      "title": "DD112 - Daily Dictation 112",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 112,
+      "hint": "第112期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 113,
+      "title": "DD113 - Daily Dictation 113",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 113,
+      "hint": "第113期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 114,
+      "title": "DD114 - Daily Dictation 114",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 114,
+      "hint": "第114期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 115,
+      "title": "DD115 - Daily Dictation 115",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 115,
+      "hint": "第115期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 116,
+      "title": "DD116 - Daily Dictation 116",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 116,
+      "hint": "第116期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 117,
+      "title": "DD117 - Daily Dictation 117",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 117,
+      "hint": "第117期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 118,
+      "title": "DD118 - Daily Dictation 118",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 118,
+      "hint": "第118期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 119,
+      "title": "DD119 - Daily Dictation 119",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 119,
+      "hint": "第119期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 120,
+      "title": "DD120 - Daily Dictation 120",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 120,
+      "hint": "第120期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 121,
+      "title": "DD121 - Daily Dictation 121",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 121,
+      "hint": "第121期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 122,
+      "title": "DD122 - Daily Dictation 122",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 122,
+      "hint": "第122期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 123,
+      "title": "DD123 - Daily Dictation 123",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 123,
+      "hint": "第123期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 124,
+      "title": "DD124 - Daily Dictation 124",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 124,
+      "hint": "第124期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 125,
+      "title": "DD125 - Daily Dictation 125",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 125,
+      "hint": "第125期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 126,
+      "title": "DD126 - Daily Dictation 126",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 126,
+      "hint": "第126期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 127,
+      "title": "DD127 - Daily Dictation 127",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 127,
+      "hint": "第127期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 128,
+      "title": "DD128 - Daily Dictation 128",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 128,
+      "hint": "第128期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 129,
+      "title": "DD129 - Daily Dictation 129",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 129,
+      "hint": "第129期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 130,
+      "title": "DD130 - Daily Dictation 130",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 130,
+      "hint": "第130期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 131,
+      "title": "DD131 - Daily Dictation 131",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 131,
+      "hint": "第131期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 132,
+      "title": "DD132 - Daily Dictation 132",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 132,
+      "hint": "第132期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 133,
+      "title": "DD133 - Daily Dictation 133",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 133,
+      "hint": "第133期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 134,
+      "title": "DD134 - Daily Dictation 134",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 134,
+      "hint": "第134期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 135,
+      "title": "DD135 - Daily Dictation 135",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 135,
+      "hint": "第135期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 136,
+      "title": "DD136 - Daily Dictation 136",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 136,
+      "hint": "第136期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 137,
+      "title": "DD137 - Daily Dictation 137",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 137,
+      "hint": "第137期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 138,
+      "title": "DD138 - Daily Dictation 138",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 138,
+      "hint": "第138期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 139,
+      "title": "DD139 - Daily Dictation 139",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 139,
+      "hint": "第139期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 140,
+      "title": "DD140 - Daily Dictation 140",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 140,
+      "hint": "第140期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 141,
+      "title": "DD141 - Daily Dictation 141",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 141,
+      "hint": "第141期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 142,
+      "title": "DD142 - Daily Dictation 142",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 142,
+      "hint": "第142期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 143,
+      "title": "DD143 - Daily Dictation 143",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 143,
+      "hint": "第143期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 144,
+      "title": "DD144 - Daily Dictation 144",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 144,
+      "hint": "第144期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 145,
+      "title": "DD145 - Daily Dictation 145",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 145,
+      "hint": "第145期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 146,
+      "title": "DD146 - Daily Dictation 146",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 146,
+      "hint": "第146期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 147,
+      "title": "DD147 - Daily Dictation 147",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 147,
+      "hint": "第147期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 148,
+      "title": "DD148 - Daily Dictation 148",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 148,
+      "hint": "第148期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 149,
+      "title": "DD149 - Daily Dictation 149",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 149,
+      "hint": "第149期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 150,
+      "title": "DD150 - Daily Dictation 150",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 150,
+      "hint": "第150期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 151,
+      "title": "DD151 - Daily Dictation 151",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 151,
+      "hint": "第151期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 152,
+      "title": "DD152 - Daily Dictation 152",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 152,
+      "hint": "第152期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 153,
+      "title": "DD153 - Daily Dictation 153",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 153,
+      "hint": "第153期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 154,
+      "title": "DD154 - Daily Dictation 154",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 154,
+      "hint": "第154期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 155,
+      "title": "DD155 - Daily Dictation 155",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 155,
+      "hint": "第155期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 156,
+      "title": "DD156 - Daily Dictation 156",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 156,
+      "hint": "第156期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 157,
+      "title": "DD157 - Daily Dictation 157",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 157,
+      "hint": "第157期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 158,
+      "title": "DD158 - Daily Dictation 158",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 158,
+      "hint": "第158期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 159,
+      "title": "DD159 - Daily Dictation 159",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 159,
+      "hint": "第159期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 160,
+      "title": "DD160 - Daily Dictation 160",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 160,
+      "hint": "第160期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 161,
+      "title": "DD161 - Daily Dictation 161",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 161,
+      "hint": "第161期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 162,
+      "title": "DD162 - Daily Dictation 162",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 162,
+      "hint": "第162期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 163,
+      "title": "DD163 - Daily Dictation 163",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 163,
+      "hint": "第163期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 164,
+      "title": "DD164 - Daily Dictation 164",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 164,
+      "hint": "第164期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 165,
+      "title": "DD165 - Daily Dictation 165",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 165,
+      "hint": "第165期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 166,
+      "title": "DD166 - Daily Dictation 166",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 166,
+      "hint": "第166期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 167,
+      "title": "DD167 - Daily Dictation 167",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 167,
+      "hint": "第167期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 168,
+      "title": "DD168 - Daily Dictation 168",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 168,
+      "hint": "第168期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 169,
+      "title": "DD169 - Daily Dictation 169",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 169,
+      "hint": "第169期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 170,
+      "title": "DD170 - Daily Dictation 170",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 170,
+      "hint": "第170期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 171,
+      "title": "DD171 - Daily Dictation 171",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 171,
+      "hint": "第171期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 172,
+      "title": "DD172 - Daily Dictation 172",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 172,
+      "hint": "第172期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 173,
+      "title": "DD173 - Daily Dictation 173",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 173,
+      "hint": "第173期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 174,
+      "title": "DD174 - Daily Dictation 174",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 174,
+      "hint": "第174期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 175,
+      "title": "DD175 - Daily Dictation 175",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 175,
+      "hint": "第175期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 176,
+      "title": "DD176 - Daily Dictation 176",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 176,
+      "hint": "第176期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 177,
+      "title": "DD177 - Daily Dictation 177",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 177,
+      "hint": "第177期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 178,
+      "title": "DD178 - Daily Dictation 178",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 178,
+      "hint": "第178期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 179,
+      "title": "DD179 - Daily Dictation 179",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 179,
+      "hint": "第179期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 180,
+      "title": "DD180 - Daily Dictation 180",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 180,
+      "hint": "第180期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 181,
+      "title": "DD181 - Daily Dictation 181",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 181,
+      "hint": "第181期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 182,
+      "title": "DD182 - Daily Dictation 182",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 182,
+      "hint": "第182期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 183,
+      "title": "DD183 - Daily Dictation 183",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 183,
+      "hint": "第183期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 184,
+      "title": "DD184 - Daily Dictation 184",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 184,
+      "hint": "第184期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 185,
+      "title": "DD185 - Daily Dictation 185",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 185,
+      "hint": "第185期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 186,
+      "title": "DD186 - Daily Dictation 186",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 186,
+      "hint": "第186期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 187,
+      "title": "DD187 - Daily Dictation 187",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 187,
+      "hint": "第187期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 188,
+      "title": "DD188 - Daily Dictation 188",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 188,
+      "hint": "第188期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 189,
+      "title": "DD189 - Daily Dictation 189",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 189,
+      "hint": "第189期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 190,
+      "title": "DD190 - Daily Dictation 190",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 190,
+      "hint": "第190期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 191,
+      "title": "DD191 - Daily Dictation 191",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 191,
+      "hint": "第191期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 192,
+      "title": "DD192 - Daily Dictation 192",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 192,
+      "hint": "第192期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 193,
+      "title": "DD193 - Daily Dictation 193",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 193,
+      "hint": "第193期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 194,
+      "title": "DD194 - Daily Dictation 194",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 194,
+      "hint": "第194期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 195,
+      "title": "DD195 - Daily Dictation 195",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 195,
+      "hint": "第195期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 196,
+      "title": "DD196 - Daily Dictation 196",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 196,
+      "hint": "第196期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 197,
+      "title": "DD197 - Daily Dictation 197",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 197,
+      "hint": "第197期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 198,
+      "title": "DD198 - Daily Dictation 198",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 198,
+      "hint": "第198期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 199,
+      "title": "DD199 - Daily Dictation 199",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 199,
+      "hint": "第199期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 200,
+      "title": "DD200 - Daily Dictation 200",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 200,
+      "hint": "第200期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 201,
+      "title": "DD201 - Daily Dictation 201",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 201,
+      "hint": "第201期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 202,
+      "title": "DD202 - Daily Dictation 202",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 202,
+      "hint": "第202期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 203,
+      "title": "DD203 - Daily Dictation 203",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 203,
+      "hint": "第203期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 204,
+      "title": "DD204 - Daily Dictation 204",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 204,
+      "hint": "第204期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 205,
+      "title": "DD205 - Daily Dictation 205",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 205,
+      "hint": "第205期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 206,
+      "title": "DD206 - Daily Dictation 206",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 206,
+      "hint": "第206期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 207,
+      "title": "DD207 - Daily Dictation 207",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 207,
+      "hint": "第207期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 208,
+      "title": "DD208 - Daily Dictation 208",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 208,
+      "hint": "第208期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 209,
+      "title": "DD209 - Daily Dictation 209",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 209,
+      "hint": "第209期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 210,
+      "title": "DD210 - Daily Dictation 210",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 210,
+      "hint": "第210期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 211,
+      "title": "DD211 - Daily Dictation 211",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 211,
+      "hint": "第211期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 212,
+      "title": "DD212 - Daily Dictation 212",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 212,
+      "hint": "第212期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 213,
+      "title": "DD213 - Daily Dictation 213",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 213,
+      "hint": "第213期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 214,
+      "title": "DD214 - Daily Dictation 214",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 214,
+      "hint": "第214期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 215,
+      "title": "DD215 - Daily Dictation 215",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 215,
+      "hint": "第215期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 216,
+      "title": "DD216 - Daily Dictation 216",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 216,
+      "hint": "第216期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 217,
+      "title": "DD217 - Daily Dictation 217",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 217,
+      "hint": "第217期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 218,
+      "title": "DD218 - Daily Dictation 218",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 218,
+      "hint": "第218期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 219,
+      "title": "DD219 - Daily Dictation 219",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 219,
+      "hint": "第219期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 220,
+      "title": "DD220 - Daily Dictation 220",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 220,
+      "hint": "第220期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 221,
+      "title": "DD221 - Daily Dictation 221",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 221,
+      "hint": "第221期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 222,
+      "title": "DD222 - Daily Dictation 222",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 222,
+      "hint": "第222期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 223,
+      "title": "DD223 - Daily Dictation 223",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 223,
+      "hint": "第223期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 224,
+      "title": "DD224 - Daily Dictation 224",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 224,
+      "hint": "第224期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 225,
+      "title": "DD225 - Daily Dictation 225",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 225,
+      "hint": "第225期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 226,
+      "title": "DD226 - Daily Dictation 226",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 226,
+      "hint": "第226期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 227,
+      "title": "DD227 - Daily Dictation 227",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 227,
+      "hint": "第227期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 228,
+      "title": "DD228 - Daily Dictation 228",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 228,
+      "hint": "第228期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 229,
+      "title": "DD229 - Daily Dictation 229",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 229,
+      "hint": "第229期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 230,
+      "title": "DD230 - Daily Dictation 230",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 230,
+      "hint": "第230期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 231,
+      "title": "DD231 - Daily Dictation 231",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 231,
+      "hint": "第231期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 232,
+      "title": "DD232 - Daily Dictation 232",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 232,
+      "hint": "第232期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 233,
+      "title": "DD233 - Daily Dictation 233",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 233,
+      "hint": "第233期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 234,
+      "title": "DD234 - Daily Dictation 234",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 234,
+      "hint": "第234期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 235,
+      "title": "DD235 - Daily Dictation 235",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 235,
+      "hint": "第235期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 236,
+      "title": "DD236 - Daily Dictation 236",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 236,
+      "hint": "第236期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 237,
+      "title": "DD237 - Daily Dictation 237",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 237,
+      "hint": "第237期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 238,
+      "title": "DD238 - Daily Dictation 238",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 238,
+      "hint": "第238期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 239,
+      "title": "DD239 - Daily Dictation 239",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 239,
+      "hint": "第239期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 240,
+      "title": "DD240 - Daily Dictation 240",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 240,
+      "hint": "第240期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 241,
+      "title": "DD241 - Daily Dictation 241",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 241,
+      "hint": "第241期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 242,
+      "title": "DD242 - Daily Dictation 242",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 242,
+      "hint": "第242期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 243,
+      "title": "DD243 - Daily Dictation 243",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 243,
+      "hint": "第243期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 244,
+      "title": "DD244 - Daily Dictation 244",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 244,
+      "hint": "第244期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 245,
+      "title": "DD245 - Daily Dictation 245",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 245,
+      "hint": "第245期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 246,
+      "title": "DD246 - Daily Dictation 246",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 246,
+      "hint": "第246期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 247,
+      "title": "DD247 - Daily Dictation 247",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 247,
+      "hint": "第247期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 248,
+      "title": "DD248 - Daily Dictation 248",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 248,
+      "hint": "第248期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 249,
+      "title": "DD249 - Daily Dictation 249",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 249,
+      "hint": "第249期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 250,
+      "title": "DD250 - Daily Dictation 250",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 250,
+      "hint": "第250期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 251,
+      "title": "DD251 - Daily Dictation 251",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 251,
+      "hint": "第251期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 252,
+      "title": "DD252 - Daily Dictation 252",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 252,
+      "hint": "第252期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 253,
+      "title": "DD253 - Daily Dictation 253",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 253,
+      "hint": "第253期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 254,
+      "title": "DD254 - Daily Dictation 254",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 254,
+      "hint": "第254期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 255,
+      "title": "DD255 - Daily Dictation 255",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 255,
+      "hint": "第255期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 256,
+      "title": "DD256 - Daily Dictation 256",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 256,
+      "hint": "第256期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 257,
+      "title": "DD257 - Daily Dictation 257",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 257,
+      "hint": "第257期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 258,
+      "title": "DD258 - Daily Dictation 258",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 258,
+      "hint": "第258期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 259,
+      "title": "DD259 - Daily Dictation 259",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 259,
+      "hint": "第259期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 260,
+      "title": "DD260 - Daily Dictation 260",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 260,
+      "hint": "第260期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 261,
+      "title": "DD261 - Daily Dictation 261",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 261,
+      "hint": "第261期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 262,
+      "title": "DD262 - Daily Dictation 262",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 262,
+      "hint": "第262期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 263,
+      "title": "DD263 - Daily Dictation 263",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 263,
+      "hint": "第263期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 264,
+      "title": "DD264 - Daily Dictation 264",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 264,
+      "hint": "第264期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 265,
+      "title": "DD265 - Daily Dictation 265",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 265,
+      "hint": "第265期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 266,
+      "title": "DD266 - Daily Dictation 266",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 266,
+      "hint": "第266期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 267,
+      "title": "DD267 - Daily Dictation 267",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 267,
+      "hint": "第267期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 268,
+      "title": "DD268 - Daily Dictation 268",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 268,
+      "hint": "第268期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 269,
+      "title": "DD269 - Daily Dictation 269",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 269,
+      "hint": "第269期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 270,
+      "title": "DD270 - Daily Dictation 270",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 270,
+      "hint": "第270期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 271,
+      "title": "DD271 - Daily Dictation 271",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 271,
+      "hint": "第271期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 272,
+      "title": "DD272 - Daily Dictation 272",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 272,
+      "hint": "第272期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 273,
+      "title": "DD273 - Daily Dictation 273",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 273,
+      "hint": "第273期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 274,
+      "title": "DD274 - Daily Dictation 274",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 274,
+      "hint": "第274期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 275,
+      "title": "DD275 - Daily Dictation 275",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 275,
+      "hint": "第275期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 276,
+      "title": "DD276 - Daily Dictation 276",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 276,
+      "hint": "第276期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 277,
+      "title": "DD277 - Daily Dictation 277",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 277,
+      "hint": "第277期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 278,
+      "title": "DD278 - Daily Dictation 278",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 278,
+      "hint": "第278期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 279,
+      "title": "DD279 - Daily Dictation 279",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 279,
+      "hint": "第279期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 280,
+      "title": "DD280 - Daily Dictation 280",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 280,
+      "hint": "第280期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 281,
+      "title": "DD281 - Daily Dictation 281",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 281,
+      "hint": "第281期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 282,
+      "title": "DD282 - Daily Dictation 282",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 282,
+      "hint": "第282期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 283,
+      "title": "DD283 - Daily Dictation 283",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 283,
+      "hint": "第283期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 284,
+      "title": "DD284 - Daily Dictation 284",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 284,
+      "hint": "第284期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 285,
+      "title": "DD285 - Daily Dictation 285",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 285,
+      "hint": "第285期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 286,
+      "title": "DD286 - Daily Dictation 286",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 286,
+      "hint": "第286期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 287,
+      "title": "DD287 - Daily Dictation 287",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 287,
+      "hint": "第287期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 288,
+      "title": "DD288 - Daily Dictation 288",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 288,
+      "hint": "第288期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 289,
+      "title": "DD289 - Daily Dictation 289",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 289,
+      "hint": "第289期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 290,
+      "title": "DD290 - Daily Dictation 290",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 290,
+      "hint": "第290期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 291,
+      "title": "DD291 - Daily Dictation 291",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 291,
+      "hint": "第291期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 292,
+      "title": "DD292 - Daily Dictation 292",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 292,
+      "hint": "第292期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 293,
+      "title": "DD293 - Daily Dictation 293",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 293,
+      "hint": "第293期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 294,
+      "title": "DD294 - Daily Dictation 294",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 294,
+      "hint": "第294期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 295,
+      "title": "DD295 - Daily Dictation 295",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 295,
+      "hint": "第295期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 296,
+      "title": "DD296 - Daily Dictation 296",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 296,
+      "hint": "第296期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 297,
+      "title": "DD297 - Daily Dictation 297",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 297,
+      "hint": "第297期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 298,
+      "title": "DD298 - Daily Dictation 298",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 298,
+      "hint": "第298期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 299,
+      "title": "DD299 - Daily Dictation 299",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 299,
+      "hint": "第299期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 300,
+      "title": "DD300 - Daily Dictation 300",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 300,
+      "hint": "第300期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 301,
+      "title": "DD301 - Daily Dictation 301",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 301,
+      "hint": "第301期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 302,
+      "title": "DD302 - Daily Dictation 302",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 302,
+      "hint": "第302期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 303,
+      "title": "DD303 - Daily Dictation 303",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 303,
+      "hint": "第303期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 304,
+      "title": "DD304 - Daily Dictation 304",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 304,
+      "hint": "第304期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 305,
+      "title": "DD305 - Daily Dictation 305",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 305,
+      "hint": "第305期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 306,
+      "title": "DD306 - Daily Dictation 306",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 306,
+      "hint": "第306期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 307,
+      "title": "DD307 - Daily Dictation 307",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 307,
+      "hint": "第307期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 308,
+      "title": "DD308 - Daily Dictation 308",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 308,
+      "hint": "第308期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 309,
+      "title": "DD309 - Daily Dictation 309",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 309,
+      "hint": "第309期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 310,
+      "title": "DD310 - Daily Dictation 310",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 310,
+      "hint": "第310期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 311,
+      "title": "DD311 - Daily Dictation 311",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 311,
+      "hint": "第311期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 312,
+      "title": "DD312 - Daily Dictation 312",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 312,
+      "hint": "第312期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 313,
+      "title": "DD313 - Daily Dictation 313",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 313,
+      "hint": "第313期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 314,
+      "title": "DD314 - Daily Dictation 314",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 314,
+      "hint": "第314期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 315,
+      "title": "DD315 - Daily Dictation 315",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 315,
+      "hint": "第315期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 316,
+      "title": "DD316 - Daily Dictation 316",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 316,
+      "hint": "第316期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 317,
+      "title": "DD317 - Daily Dictation 317",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 317,
+      "hint": "第317期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 318,
+      "title": "DD318 - Daily Dictation 318",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 318,
+      "hint": "第318期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 319,
+      "title": "DD319 - Daily Dictation 319",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 319,
+      "hint": "第319期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 320,
+      "title": "DD320 - Daily Dictation 320",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 320,
+      "hint": "第320期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 321,
+      "title": "DD321 - Daily Dictation 321",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 321,
+      "hint": "第321期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 322,
+      "title": "DD322 - Daily Dictation 322",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 322,
+      "hint": "第322期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 323,
+      "title": "DD323 - Daily Dictation 323",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 323,
+      "hint": "第323期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 324,
+      "title": "DD324 - Daily Dictation 324",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 324,
+      "hint": "第324期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 325,
+      "title": "DD325 - Daily Dictation 325",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 325,
+      "hint": "第325期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 326,
+      "title": "DD326 - Daily Dictation 326",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 326,
+      "hint": "第326期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 327,
+      "title": "DD327 - Daily Dictation 327",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 327,
+      "hint": "第327期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 328,
+      "title": "DD328 - Daily Dictation 328",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 328,
+      "hint": "第328期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 329,
+      "title": "DD329 - Daily Dictation 329",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 329,
+      "hint": "第329期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 330,
+      "title": "DD330 - Daily Dictation 330",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 330,
+      "hint": "第330期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 331,
+      "title": "DD331 - Daily Dictation 331",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 331,
+      "hint": "第331期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 332,
+      "title": "DD332 - Daily Dictation 332",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 332,
+      "hint": "第332期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 333,
+      "title": "DD333 - Daily Dictation 333",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 333,
+      "hint": "第333期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 334,
+      "title": "DD334 - Daily Dictation 334",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 334,
+      "hint": "第334期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 335,
+      "title": "DD335 - Daily Dictation 335",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 335,
+      "hint": "第335期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 336,
+      "title": "DD336 - Daily Dictation 336",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 336,
+      "hint": "第336期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 337,
+      "title": "DD337 - Daily Dictation 337",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 337,
+      "hint": "第337期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 338,
+      "title": "DD338 - Daily Dictation 338",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 338,
+      "hint": "第338期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 339,
+      "title": "DD339 - Daily Dictation 339",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 339,
+      "hint": "第339期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 340,
+      "title": "DD340 - Daily Dictation 340",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 340,
+      "hint": "第340期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 341,
+      "title": "DD341 - Daily Dictation 341",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 341,
+      "hint": "第341期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 342,
+      "title": "DD342 - Daily Dictation 342",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 342,
+      "hint": "第342期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 343,
+      "title": "DD343 - Daily Dictation 343",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 343,
+      "hint": "第343期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 344,
+      "title": "DD344 - Daily Dictation 344",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 344,
+      "hint": "第344期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 345,
+      "title": "DD345 - Daily Dictation 345",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 345,
+      "hint": "第345期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 346,
+      "title": "DD346 - Daily Dictation 346",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 346,
+      "hint": "第346期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 347,
+      "title": "DD347 - Daily Dictation 347",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 347,
+      "hint": "第347期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 348,
+      "title": "DD348 - Daily Dictation 348",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 348,
+      "hint": "第348期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 349,
+      "title": "DD349 - Daily Dictation 349",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 349,
+      "hint": "第349期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 350,
+      "title": "DD350 - Daily Dictation 350",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 350,
+      "hint": "第350期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 351,
+      "title": "DD351 - Daily Dictation 351",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 351,
+      "hint": "第351期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 352,
+      "title": "DD352 - Daily Dictation 352",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 352,
+      "hint": "第352期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 353,
+      "title": "DD353 - Daily Dictation 353",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 353,
+      "hint": "第353期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 354,
+      "title": "DD354 - Daily Dictation 354",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 354,
+      "hint": "第354期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 355,
+      "title": "DD355 - Daily Dictation 355",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 355,
+      "hint": "第355期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 356,
+      "title": "DD356 - Daily Dictation 356",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 356,
+      "hint": "第356期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 357,
+      "title": "DD357 - Daily Dictation 357",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 357,
+      "hint": "第357期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 358,
+      "title": "DD358 - Daily Dictation 358",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 358,
+      "hint": "第358期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 359,
+      "title": "DD359 - Daily Dictation 359",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 359,
+      "hint": "第359期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 360,
+      "title": "DD360 - Daily Dictation 360",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 360,
+      "hint": "第360期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 361,
+      "title": "DD361 - Daily Dictation 361",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 361,
+      "hint": "第361期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 362,
+      "title": "DD362 - Daily Dictation 362",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 362,
+      "hint": "第362期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 363,
+      "title": "DD363 - Daily Dictation 363",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 363,
+      "hint": "第363期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 364,
+      "title": "DD364 - Daily Dictation 364",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 364,
+      "hint": "第364期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 365,
+      "title": "DD365 - Daily Dictation 365",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 365,
+      "hint": "第365期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 366,
+      "title": "DD366 - Daily Dictation 366",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 366,
+      "hint": "第366期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 367,
+      "title": "DD367 - Daily Dictation 367",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 367,
+      "hint": "第367期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 368,
+      "title": "DD368 - Daily Dictation 368",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 368,
+      "hint": "第368期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 369,
+      "title": "DD369 - Daily Dictation 369",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 369,
+      "hint": "第369期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 370,
+      "title": "DD370 - Daily Dictation 370",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 370,
+      "hint": "第370期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 371,
+      "title": "DD371 - Daily Dictation 371",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 371,
+      "hint": "第371期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 372,
+      "title": "DD372 - Daily Dictation 372",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 372,
+      "hint": "第372期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 373,
+      "title": "DD373 - Daily Dictation 373",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 373,
+      "hint": "第373期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 374,
+      "title": "DD374 - Daily Dictation 374",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 374,
+      "hint": "第374期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 375,
+      "title": "DD375 - Daily Dictation 375",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 375,
+      "hint": "第375期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 376,
+      "title": "DD376 - Daily Dictation 376",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 376,
+      "hint": "第376期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 377,
+      "title": "DD377 - Daily Dictation 377",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 377,
+      "hint": "第377期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 378,
+      "title": "DD378 - Daily Dictation 378",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 378,
+      "hint": "第378期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 379,
+      "title": "DD379 - Daily Dictation 379",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 379,
+      "hint": "第379期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 380,
+      "title": "DD380 - Daily Dictation 380",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 380,
+      "hint": "第380期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 381,
+      "title": "DD381 - Daily Dictation 381",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 381,
+      "hint": "第381期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 382,
+      "title": "DD382 - Daily Dictation 382",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 382,
+      "hint": "第382期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 383,
+      "title": "DD383 - Daily Dictation 383",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 383,
+      "hint": "第383期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 384,
+      "title": "DD384 - Daily Dictation 384",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 384,
+      "hint": "第384期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 385,
+      "title": "DD385 - Daily Dictation 385",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 385,
+      "hint": "第385期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 386,
+      "title": "DD386 - Daily Dictation 386",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 386,
+      "hint": "第386期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 387,
+      "title": "DD387 - Daily Dictation 387",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 387,
+      "hint": "第387期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 388,
+      "title": "DD388 - Daily Dictation 388",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 388,
+      "hint": "第388期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 389,
+      "title": "DD389 - Daily Dictation 389",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 389,
+      "hint": "第389期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 390,
+      "title": "DD390 - Daily Dictation 390",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 390,
+      "hint": "第390期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 391,
+      "title": "DD391 - Daily Dictation 391",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 391,
+      "hint": "第391期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 392,
+      "title": "DD392 - Daily Dictation 392",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 392,
+      "hint": "第392期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 393,
+      "title": "DD393 - Daily Dictation 393",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 393,
+      "hint": "第393期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 394,
+      "title": "DD394 - Daily Dictation 394",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 394,
+      "hint": "第394期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 395,
+      "title": "DD395 - Daily Dictation 395",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 395,
+      "hint": "第395期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 396,
+      "title": "DD396 - Daily Dictation 396",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 396,
+      "hint": "第396期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 397,
+      "title": "DD397 - Daily Dictation 397",
+      "level": "blue",
+      "bvid": "BV1U7411a7xG",
+      "page": 397,
+      "hint": "第397期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 398,
+      "title": "DD398 - Daily Dictation 398",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 398,
+      "hint": "第398期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 399,
+      "title": "DD399 - Daily Dictation 399",
+      "level": "green",
+      "bvid": "BV1U7411a7xG",
+      "page": 399,
+      "hint": "第399期听写内容...",
+      "youtubeUrl": ""
+    },
+    {
+      "id": 400,
+      "title": "DD400 - Daily Dictation 400",
+      "level": "red",
+      "bvid": "BV1U7411a7xG",
+      "page": 400,
+      "hint": "第400期听写内容...",
+      "youtubeUrl": ""
+    }
+  ]
+}

@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coach Shane 英语学习工具 - 完整版 (1500+期)</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+        }
+        .header {
+            background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+        .header h1 { font-size: 1.5rem; }
+        .header p { font-size: 0.9rem; opacity: 0.9; margin-top: 0.5rem; }
+        .nav {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .nav-btn {
+            padding: 0.5rem 1rem;
+            border: none;
+            background: rgba(255,255,255,0.2);
+            color: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .nav-btn.active { background: white; color: #4f46e5; }
+        .main-content { max-width: 1400px; margin: 0 auto; padding: 2rem; }
+        .page { display: none; }
+        .page.active { display: block; }
+        
+        .layout {
+            display: grid;
+            grid-template-columns: 300px 1fr;
+            gap: 2rem;
+        }
+        
+        /* 左侧列表 */
+        .sidebar {
+            background: white;
+            border-radius: 12px;
+            padding: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            max-height: 80vh;
+            overflow-y: auto;
+        }
+        .filter select, .search input {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            margin-bottom: 0.5rem;
+        }
+        .pagination {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 0.5rem;
+        }
+        .pagination button {
+            padding: 0.25rem 0.5rem;
+            border: 1px solid #e2e8f0;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.8rem;
+        }
+        .pagination button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .episode-item {
+            padding: 0.6rem;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-bottom: 0.3rem;
+            background: #f1f5f9;
+            border-left: 3px solid transparent;
+            font-size: 0.9rem;
+        }
+        .episode-item:hover { background: #e0e7ff; border-left-color: #4f46e5; }
+        .episode-item.active { background: #e0e7ff; border-left-color: #4f46e5; font-weight: bold; }
+        .level-badge { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+        .level-badge.blue { background: #3b82f6; }
+        .level-badge.green { background: #10b981; }
+        .level-badge.red { background: #ef4444; }
+        .page-info { text-align: center; font-size: 0.8rem; color: #64748b; padding: 0.5rem; }
+        
+        /* 右侧内容 */
+        .content { background: white; border-radius: 12px; padding: 1.5rem; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        
+        /* 视频区 */
+        .video-box {
+            background: #000;
+            border-radius: 8px;
+            aspect-ratio: 16/9;
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+        .video-box iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .video-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: #94a3b8;
+            flex-direction: column;
+        }
+        .video-info {
+            padding: 1rem;
+            background: #f8fafc;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+        }
+        .video-info h3 { margin-bottom: 0.5rem; }
+        .video-link {
+            display: inline-block;
+            margin-top: 0.5rem;
+            color: #00a1d6;
+            text-decoration: none;
+        }
+        
+        /* 工作区 */
+        .workspace { margin-top: 1.5rem; }
+        .toolbar {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 1rem;
+            flex-wrap: wrap;
+        }
+        .tool-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #e2e8f0;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .tool-btn.primary { background: #4f46e5; color: white; border-color: #4f46e5; }
+        textarea {
+            width: 100%;
+            min-height: 200px;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            resize: vertical;
+        }
+        .hint-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 1rem;
+            margin-bottom: 1rem;
+            border-radius: 6px;
+            display: none;
+        }
+        .hint-box.show { display: block; }
+        
+        .stats {
+            background: #e0e7ff;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+        .stats strong { color: #4f46e5; font-size: 1.2rem; }
+        
+        @media (max-width: 768px) {
+            .layout { grid-template-columns: 1fr; }
+            .sidebar { max-height: 400px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>📚 Coach Shane 英语学习工具</h1>
+        <p>Daily Dictation (400期) + Easy English Expression (1100期) = 1500+期</p>
+        <nav class="nav">
+            <button class="nav-btn active" onclick="switchPage('dictation')">Daily Dictation (400)</button>
+            <button class="nav-btn" onclick="switchPage('expression')">Easy English Expression (1100)</button>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Daily Dictation 页面 -->
+        <section id="dictation-page" class="page active">
+            <div class="layout">
+                <aside class="sidebar">
+                    <div class="stats">
+                        共 <strong>400</strong> 期 | 当前第 <strong id="dd-current-page">1</strong> 页
+                    </div>
+                    <div class="filter">
+                        <select id="level-filter" onchange="resetAndRenderDD()">
+                            <option value="all">全部难度</option>
+                            <option value="blue">🟦 初级</option>
+                            <option value="green">🟩 中级</option>
+                            <option value="red">🟥 高级</option>
+                        </select>
+                    </div>
+                    <div class="pagination">
+                        <button onclick="prevDDPage()" id="dd-prev">上一页</button>
+                        <button onclick="nextDDPage()" id="dd-next">下一页</button>
+                    </div>
+                    <div id="dictation-list"></div>
+                    <div class="page-info" id="dd-page-info"></div>
+                </aside>
+                
+                <div class="content">
+                    <div class="video-box" id="video-container">
+                        <div class="video-placeholder">
+                            <p style="font-size: 3rem; margin-bottom: 1rem;">🎬</p>
+                            <p>请从左侧选择一期视频</p>
+                        </div>
+                    </div>
+                    <div class="video-info" id="video-info">
+                        <h3>未选择视频</h3>
+                    </div>
+                    
+                    <div class="workspace" id="workspace" style="display: none;">
+                        <div class="toolbar">
+                            <button class="tool-btn" onclick="toggleHint()">💡 显示提示</button>
+                            <button class="tool-btn" onclick="clearText()">🗑️ 清空</button>
+                            <button class="tool-btn primary" onclick="saveContent()">💾 保存</button>
+                        </div>
+                        <div class="hint-box" id="hint-box">
+                            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem;">
+                                <strong>首字母提示：</strong>
+                                <button class="tool-btn" onclick="editHint()" style="font-size: 0.8rem; padding: 0.25rem 0.5rem;">✏️ 编辑提示</button>
+                            </div>
+                            <p id="hint-text"></p>
+                            <div id="hint-edit-box" style="display: none; margin-top: 0.5rem;">
+                                <textarea id="hint-input" style="min-height: 60px; margin-bottom: 0.5rem;" placeholder="输入首字母提示..."></textarea>
+                                <button class="tool-btn primary" onclick="saveHint()" style="font-size: 0.8rem;">保存提示</button>
+                            </div>
+                        </div>
+                        <textarea id="content-text" placeholder="在此输入听写内容..."></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Easy English Expression 页面 -->
+        <section id="expression-page" class="page">
+            <div class="layout">
+                <aside class="sidebar">
+                    <div class="stats">
+                        共 <strong>1100</strong> 期 | 当前第 <strong id="ee-current-page">1</strong> 页
+                    </div>
+                    <div class="search">
+                        <input type="text" id="ee-search" placeholder="搜索表达..." oninput="resetAndRenderEE()">
+                    </div>
+                    <div class="pagination">
+                        <button onclick="prevEEPage()" id="ee-prev">上一页</button>
+                        <button onclick="nextEEPage()" id="ee-next">下一页</button>
+                    </div>
+                    <div id="expression-list"></div>
+                    <div class="page-info" id="ee-page-info"></div>
+                </aside>
+                
+                <div class="content">
+                    <div class="video-box" id="expr-video-container">
+                        <div class="video-placeholder">
+                            <p style="font-size: 3rem; margin-bottom: 1rem;">🎬</p>
+                            <p>请从左侧选择一期视频</p>
+                        </div>
+                    </div>
+                    <div class="video-info" id="expr-video-info">
+                        <h3>未选择视频</h3>
+                    </div>
+                    
+                    <div class="workspace" id="expr-workspace" style="display: none;">
+                        <div class="video-info" style="background: #e0e7ff; margin-bottom: 1rem;">
+                            <div style="font-size: 0.8rem; color: #64748b; margin-bottom: 0.25rem;">今日表达</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: #4f46e5;" id="expr-text">-</div>
+                            <div style="color: #64748b; margin-top: 0.25rem;" id="expr-meaning">-</div>
+                        </div>
+                        <div class="toolbar">
+                            <button class="tool-btn" onclick="clearExprNote()">🗑️ 清空</button>
+                            <button class="tool-btn primary" onclick="saveExprNote()">💾 保存笔记</button>
+                        </div>
+                        <textarea id="expr-note" placeholder="在此记录学习笔记..." style="min-height: 250px;"></textarea>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/data_complete_hints.js"></script>
+    <script>
+        // 全局状态
+        let currentEpisode = null;
+        let currentType = 'dictation';
+        
+        // 分页状态
+        const PAGE_SIZE = 20;
+        let ddPage = 1;
+        let eePage = 1;
+        let filteredDDEpisodes = [];
+        let filteredEEEpisodes = [];
+        
+        // 初始化
+        document.addEventListener('DOMContentLoaded', () => {
+            loadCustomHints(); // 加载用户自定义的提示
+            filteredDDEpisodes = DictationData.episodes;
+            filteredEEEpisodes = ExpressionData.episodes;
+            renderDDList();
+            renderEEList();
+        });
+        
+        // 切换页面
+        function switchPage(page) {
+            document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+            document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(page + '-page').classList.add('active');
+            event.target.classList.add('active');
+            currentType = page;
+        }
+        
+        // ==================== Daily Dictation ====================
+        function resetAndRenderDD() {
+            ddPage = 1;
+            const filter = document.getElementById('level-filter').value;
+            filteredDDEpisodes = filter === 'all' 
+                ? DictationData.episodes 
+                : DictationData.episodes.filter(ep => ep.level === filter);
+            renderDDList();
+        }
+        
+        function renderDDList() {
+            const list = document.getElementById('dictation-list');
+            const start = (ddPage - 1) * PAGE_SIZE;
+            const end = start + PAGE_SIZE;
+            const pageEpisodes = filteredDDEpisodes.slice(start, end);
+            
+            list.innerHTML = pageEpisodes.map(ep => {
+                const saved = localStorage.getItem('dd_' + ep.id);
+                const hasContent = saved && JSON.parse(saved).content;
+                return `
+                    <div class="episode-item" data-id="${ep.id}" onclick="selectDictation(${ep.id})">
+                        <span class="level-badge ${ep.level}"></span>
+                        DD${ep.id} ${hasContent ? '✓' : ''}
+                    </div>
+                `;
+            }).join('');
+            
+            document.getElementById('dd-current-page').textContent = ddPage;
+            document.getElementById('dd-page-info').textContent = 
+                `显示 ${start + 1}-${Math.min(end, filteredDDEpisodes.length)} / 共 ${filteredDDEpisodes.length} 期`;
+            document.getElementById('dd-prev').disabled = ddPage === 1;
+            document.getElementById('dd-next').disabled = end >= filteredDDEpisodes.length;
+        }
+        
+        function prevDDPage() {
+            if (ddPage > 1) {
+                ddPage--;
+                renderDDList();
+            }
+        }
+        
+        function nextDDPage() {
+            const maxPage = Math.ceil(filteredDDEpisodes.length / PAGE_SIZE);
+            if (ddPage < maxPage) {
+                ddPage++;
+                renderDDList();
+            }
+        }
+        
+        function selectDictation(id) {
+            const episode = DictationData.episodes.find(ep => ep.id === id);
+            if (!episode) return;
+            
+            currentEpisode = episode;
+            currentType = 'dictation';
+            
+            document.querySelectorAll('#dictation-list .episode-item').forEach(el => {
+                el.classList.toggle('active', parseInt(el.dataset.id) === id);
+            });
+            
+            loadVideo('video-container', 'video-info', episode, true);
+            document.getElementById('workspace').style.display = 'block';
+            
+            const saved = localStorage.getItem('dd_' + id);
+            document.getElementById('content-text').value = saved ? JSON.parse(saved).content : '';
+            document.getElementById('hint-text').textContent = episode.hint || '暂无提示';
+            document.getElementById('hint-box').classList.remove('show');
+        }
+        
+        // ==================== Easy English Expression ====================
+        function resetAndRenderEE() {
+            eePage = 1;
+            const search = document.getElementById('ee-search').value.toLowerCase();
+            filteredEEEpisodes = search
+                ? ExpressionData.episodes.filter(ep => 
+                    ep.title.toLowerCase().includes(search) ||
+                    ep.expression.toLowerCase().includes(search))
+                : ExpressionData.episodes;
+            renderEEList();
+        }
+        
+        function renderEEList() {
+            const list = document.getElementById('expression-list');
+            const start = (eePage - 1) * PAGE_SIZE;
+            const end = start + PAGE_SIZE;
+            const pageEpisodes = filteredEEEpisodes.slice(start, end);
+            
+            list.innerHTML = pageEpisodes.map(ep => {
+                const saved = localStorage.getItem('ee_' + ep.id);
+                const hasNote = saved && JSON.parse(saved).content;
+                return `
+                    <div class="episode-item" data-id="${ep.id}" onclick="selectExpression(${ep.id})">
+                        E3 ${String(ep.id).padStart(4, '0')} ${hasNote ? '✓' : ''}
+                    </div>
+                `;
+            }).join('');
+            
+            document.getElementById('ee-current-page').textContent = eePage;
+            document.getElementById('ee-page-info').textContent = 
+                `显示 ${start + 1}-${Math.min(end, filteredEEEpisodes.length)} / 共 ${filteredEEEpisodes.length} 期`;
+            document.getElementById('ee-prev').disabled = eePage === 1;
+            document.getElementById('ee-next').disabled = end >= filteredEEEpisodes.length;
+        }
+        
+        function prevEEPage() {
+            if (eePage > 1) {
+                eePage--;
+                renderEEList();
+            }
+        }
+        
+        function nextEEPage() {
+            const maxPage = Math.ceil(filteredEEEpisodes.length / PAGE_SIZE);
+            if (eePage < maxPage) {
+                eePage++;
+                renderEEList();
+            }
+        }
+        
+        function selectExpression(id) {
+            const episode = ExpressionData.episodes.find(ep => ep.id === id);
+            if (!episode) return;
+            
+            currentEpisode = episode;
+            currentType = 'expression';
+            
+            document.querySelectorAll('#expression-list .episode-item').forEach(el => {
+                el.classList.toggle('active', parseInt(el.dataset.id) === id);
+            });
+            
+            loadVideo('expr-video-container', 'expr-video-info', episode, false);
+            document.getElementById('expr-workspace').style.display = 'block';
+            document.getElementById('expr-text').textContent = episode.expression;
+            document.getElementById('expr-meaning').textContent = episode.meaning;
+            
+            const saved = localStorage.getItem('ee_' + id);
+            document.getElementById('expr-note').value = saved ? JSON.parse(saved).content : '';
+        }
+        
+        // ==================== 公共函数 ====================
+        function loadVideo(containerId, infoId, episode, isDictation) {
+            const container = document.getElementById(containerId);
+            const info = document.getElementById(infoId);
+            
+            const levelText = isDictation ? getLevelText(episode.level) : '';
+            const externalLink = episode.bvid 
+                ? `https://www.bilibili.com/video/${episode.bvid}?p=${episode.page || 1}`
+                : '';
+            
+            info.innerHTML = `
+                <h3>${episode.title}</h3>
+                <p>${isDictation ? '难度: ' + levelText + ' | ' : ''}${episode.expression || ''}</p>
+                ${externalLink ? `<a href="${externalLink}" target="_blank" class="video-link">🔗 在B站打开视频</a>` : ''}
+            `;
+            
+            if (episode.bvid) {
+                const biliUrl = `https://player.bilibili.com/player.html?bvid=${episode.bvid}&page=${episode.page || 1}&high_quality=1&danmaku=0`;
+                container.innerHTML = `
+                    <iframe src="${biliUrl}" title="${episode.title}" allowfullscreen style="width: 100%; height: 100%;"></iframe>
+                `;
+            }
+        }
+        
+        function getLevelText(level) {
+            const map = { blue: '初级', green: '中级', red: '高级' };
+            return map[level] || level;
+        }
+        
+        function toggleHint() {
+            document.getElementById('hint-box').classList.toggle('show');
+        }
+        
+        function editHint() {
+            const hintText = document.getElementById('hint-text').textContent;
+            document.getElementById('hint-input').value = hintText;
+            document.getElementById('hint-edit-box').style.display = 'block';
+        }
+        
+        function saveHint() {
+            if (!currentEpisode) return;
+            const newHint = document.getElementById('hint-input').value;
+            currentEpisode.hint = newHint;
+            document.getElementById('hint-text').textContent = newHint;
+            document.getElementById('hint-edit-box').style.display = 'none';
+            
+            // 保存到本地存储
+            const hints = JSON.parse(localStorage.getItem('dd_hints') || '{}');
+            hints[currentEpisode.id] = newHint;
+            localStorage.setItem('dd_hints', JSON.stringify(hints));
+            
+            alert('提示已保存！');
+        }
+        
+        // 加载保存的自定义提示
+        function loadCustomHints() {
+            const hints = JSON.parse(localStorage.getItem('dd_hints') || '{}');
+            for (const [id, hint] of Object.entries(hints)) {
+                const episode = DictationData.episodes.find(ep => ep.id == id);
+                if (episode) episode.hint = hint;
+            }
+        }
+        
+        function clearText() {
+            if (confirm('确定清空吗？')) document.getElementById('content-text').value = '';
+        }
+        
+        function clearExprNote() {
+            if (confirm('确定清空笔记吗？')) document.getElementById('expr-note').value = '';
+        }
+        
+        function saveContent() {
+            if (!currentEpisode) return;
+            const content = document.getElementById('content-text').value;
+            localStorage.setItem('dd_' + currentEpisode.id, JSON.stringify({
+                content: content,
+                time: new Date().toISOString()
+            }));
+            alert('已保存！');
+            renderDDList();
+        }
+        
+        function saveExprNote() {
+            if (!currentEpisode) return;
+            const content = document.getElementById('expr-note').value;
+            localStorage.setItem('ee_' + currentEpisode.id, JSON.stringify({
+                content: content,
+                time: new Date().toISOString()
+            }));
+            alert('笔记已保存！');
+            renderEEList();
+        }
+    </script>
+</body>
+</html>

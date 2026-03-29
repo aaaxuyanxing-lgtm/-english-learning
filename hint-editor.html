@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>首字母提示编辑器 - Daily Dictation</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+        .container { max-width: 900px; margin: 0 auto; }
+        h1 { color: #333; margin-bottom: 10px; }
+        .subtitle { color: #666; margin-bottom: 20px; }
+        
+        .editor-box {
+            background: white;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        
+        .episode-selector {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            align-items: center;
+        }
+        select, input {
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+        }
+        
+        .video-preview {
+            background: #000;
+            border-radius: 8px;
+            aspect-ratio: 16/9;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+        
+        .input-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #555;
+        }
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 16px;
+            resize: vertical;
+            min-height: 100px;
+            font-family: inherit;
+        }
+        
+        .btn {
+            padding: 12px 24px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-right: 10px;
+        }
+        .btn-primary { background: #4f46e5; color: white; }
+        .btn-secondary { background: #e2e8f0; color: #333; }
+        
+        .hint-preview {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+        
+        .progress-bar {
+            background: #e2e8f0;
+            height: 20px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 20px;
+        }
+        .progress-fill {
+            background: linear-gradient(90deg, #4f46e5, #06b6d4);
+            height: 100%;
+            transition: width 0.3s;
+        }
+        .progress-text {
+            text-align: center;
+            margin-top: 5px;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .nav-links {
+            margin-top: 20px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+        }
+        .nav-links a {
+            color: #4f46e5;
+            text-decoration: none;
+        }
+        
+        .tool-section {
+            background: #e0e7ff;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        .tool-title { font-weight: bold; margin-bottom: 10px; }
+        
+        .batch-input {
+            display: grid;
+            grid-template-columns: 80px 1fr;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📝 首字母提示编辑器</h1>
+        <p class="subtitle">为 Daily Dictation 添加或修改首字母提示</p>
+        
+        <div class="progress-bar">
+            <div class="progress-fill" id="progress" style="width: 12.5%"></div>
+        </div>
+        <div class="progress-text" id="progress-text">已添加提示: 50 / 400 期</div>
+        
+        <div class="editor-box">
+            <div class="episode-selector">
+                <label>选择期数:</label>
+                <select id="episode-select" onchange="loadEpisode()">
+                    <!-- 动态生成 -->
+                </select>
+                <span id="level-badge"></span>
+            </div>
+            
+            <div class="video-preview" id="video-box">
+                <p>选择期数后视频将显示在这里</p>
+            </div>
+            
+            <div class="input-group">
+                <label>听写原文（可选）:</label>
+                <textarea id="original-text" placeholder="粘贴完整的听写原文..."></textarea>
+            </div>
+            
+            <button class="btn btn-secondary" onclick="convertToHint()">🔃 自动生成首字母提示</button>
+            
+            <div class="input-group" style="margin-top: 15px;">
+                <label>首字母提示:</label>
+                <textarea id="hint-text" placeholder="输入首字母提示，格式：T.. q.. b.. i.. r.. o.. t.. h.."></textarea>
+            </div>
+            
+            <div class="hint-preview" id="preview">
+                <strong>预览:</strong> <span id="preview-text">暂无提示</span>
+            </div>
+            
+            <div style="margin-top: 20px;">
+                <button class="btn btn-primary" onclick="saveHint()">💾 保存提示</button>
+                <button class="btn btn-secondary" onclick="exportData()">📥 导出数据</button>
+            </div>
+        </div>
+        
+        <div class="tool-section">
+            <div class="tool-title">⚡ 批量添加工具</div>
+            <p style="margin-bottom: 10px; color: #666;">格式：期号 + 原文，每行一条</p>
+            <div class="batch-input">
+                <input type="number" id="batch-id" placeholder="期号" min="1" max="400">
+                <textarea id="batch-text" placeholder="粘贴听写原文..." style="min-height: 60px;"></textarea>
+            </div>
+            <button class="btn btn-primary" onclick="batchAdd()">批量添加</button>
+        </div>
+        
+        <div class="nav-links">
+            <a href="index-full.html">← 返回主页面</a>
+        </div>
+    </div>
+
+    <script src="js/data_complete_hints.js"></script>
+    <script>
+        let currentEpisode = null;
+        let customHints = JSON.parse(localStorage.getItem('dd_hints_v2') || '{}');
+        
+        // 统计真实提示数量
+        const REAL_HINT_COUNT = Object.keys(realHints).length;
+        
+        // 初始化
+        document.addEventListener('DOMContentLoaded', () => {
+            initEpisodeSelect();
+            updateProgress();
+            console.log(`已加载 ${REAL_HINT_COUNT} 期真实提示`);
+        });
+        
+        function initEpisodeSelect() {
+            const select = document.getElementById('episode-select');
+            DictationData.episodes.forEach(ep => {
+                const hasHint = realHints[ep.id] || customHints[ep.id];
+                const option = document.createElement('option');
+                option.value = ep.id;
+                option.textContent = `DD${ep.id} ${hasHint ? '✓' : ''}`;
+                select.appendChild(option);
+            });
+            
+            // 加载第一个没有提示的期数
+            const firstEmpty = DictationData.episodes.find(ep => !realHints[ep.id] && !customHints[ep.id]);
+            if (firstEmpty) {
+                select.value = firstEmpty.id;
+                loadEpisode();
+            }
+        }
+        
+        function loadEpisode() {
+            const id = parseInt(document.getElementById('episode-select').value);
+            currentEpisode = DictationData.episodes.find(ep => ep.id === id);
+            
+            // 显示难度
+            const levelColors = { blue: '🟦', green: '🟩', red: '🟥' };
+            document.getElementById('level-badge').textContent = 
+                `${levelColors[currentEpisode.level]} ${currentEpisode.level}`;
+            
+            // 加载视频
+            const biliUrl = `https://player.bilibili.com/player.html?bvid=${currentEpisode.bvid}&page=${currentEpisode.page}&high_quality=1&danmaku=0`;
+            document.getElementById('video-box').innerHTML = `
+                <iframe src="${biliUrl}" style="width: 100%; height: 100%; border: none;" allowfullscreen></iframe>
+            `;
+            
+            // 加载提示
+            const hint = realHints[id] || customHints[id] || '';
+            document.getElementById('hint-text').value = hint;
+            document.getElementById('original-text').value = '';
+            updatePreview();
+        }
+        
+        function convertToHint() {
+            const text = document.getElementById('original-text').value;
+            if (!text) {
+                alert('请先粘贴听写原文');
+                return;
+            }
+            
+            // 转换为首字母提示
+            const hint = text.replace(/\b([a-zA-Z])[a-zA-Z']*\b/g, '$1..')
+                           .replace(/\s+/g, ' ')
+                           .trim();
+            
+            document.getElementById('hint-text').value = hint;
+            updatePreview();
+        }
+        
+        function updatePreview() {
+            const hint = document.getElementById('hint-text').value;
+            document.getElementById('preview-text').textContent = hint || '暂无提示';
+        }
+        
+        document.getElementById('hint-text').addEventListener('input', updatePreview);
+        
+        function saveHint() {
+            if (!currentEpisode) return;
+            
+            const hint = document.getElementById('hint-text').value.trim();
+            if (!hint) {
+                alert('请输入提示内容');
+                return;
+            }
+            
+            customHints[currentEpisode.id] = hint;
+            localStorage.setItem('dd_hints_v2', JSON.stringify(customHints));
+            
+            // 更新期数列表显示
+            updateEpisodeSelectText();
+            updateProgress();
+            
+            alert(`DD${currentEpisode.id} 的提示已保存！`);
+            
+            // 自动跳转到下一期
+            const nextId = currentEpisode.id + 1;
+            if (nextId <= 400) {
+                document.getElementById('episode-select').value = nextId;
+                loadEpisode();
+            }
+        }
+        
+        function batchAdd() {
+            const id = parseInt(document.getElementById('batch-id').value);
+            const text = document.getElementById('batch-text').value.trim();
+            
+            if (!id || !text) {
+                alert('请输入期号和原文');
+                return;
+            }
+            
+            const hint = text.replace(/\b([a-zA-Z])[a-zA-Z']*\b/g, '$1..')
+                           .replace(/\s+/g, ' ')
+                           .trim();
+            
+            customHints[id] = hint;
+            localStorage.setItem('dd_hints_v2', JSON.stringify(customHints));
+            
+            document.getElementById('batch-id').value = '';
+            document.getElementById('batch-text').value = '';
+            
+            updateProgress();
+            alert(`DD${id} 的提示已批量添加！`);
+        }
+        
+        function exportData() {
+            const data = {
+                realHints: realHints,
+                customHints: customHints,
+                total: Object.keys(realHints).length + Object.keys(customHints).length
+            };
+            
+            const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `dd_hints_${new Date().toISOString().split('T')[0]}.json`;
+            a.click();
+        }
+        
+        function updateProgress() {
+            const customCount = Object.keys(customHints).length;
+            const total = REAL_HINT_COUNT + customCount;
+            const percent = (total / 400) * 100;
+            
+            document.getElementById('progress').style.width = percent + '%';
+            document.getElementById('progress-text').textContent = 
+                `已添加提示: ${total} / 400 期 (真实数据: ${REAL_HINT_COUNT}, 用户添加: ${customCount})`;
+        }
+        
+        function updateEpisodeSelectText() {
+            const select = document.getElementById('episode-select');
+            Array.from(select.options).forEach(option => {
+                const id = parseInt(option.value);
+                const hasRealHint = realHints[id];
+                const hasCustomHint = customHints[id];
+                let marker = '';
+                if (hasRealHint) marker = '✓✓'; // 真实提示
+                else if (hasCustomHint) marker = '✓'; // 用户添加
+                option.textContent = `DD${id} ${marker}`;
+            });
+        }
+    </script>
+</body>
+</html>

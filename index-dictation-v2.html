@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coach Shane Daily Dictation - 答案对照版</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #f8fafc;
+            color: #1e293b;
+        }
+        .header {
+            background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
+            color: white;
+            padding: 1rem 2rem;
+            text-align: center;
+        }
+        .header h1 { font-size: 1.5rem; }
+        .header p { font-size: 0.9rem; opacity: 0.9; margin-top: 0.5rem; }
+        
+        .main-content { max-width: 1600px; margin: 0 auto; padding: 1.5rem; }
+        
+        .layout {
+            display: grid;
+            grid-template-columns: 280px 1fr 400px;
+            gap: 1.5rem;
+        }
+        
+        /* 左侧列表 */
+        .sidebar {
+            background: white;
+            border-radius: 12px;
+            padding: 1rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            max-height: 85vh;
+            overflow-y: auto;
+        }
+        .filter select {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 6px;
+            margin-bottom: 0.75rem;
+        }
+        .pagination {
+            display: flex;
+            justify-content: space-between;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #e2e8f0;
+            margin-bottom: 0.5rem;
+        }
+        .pagination button {
+            padding: 0.25rem 0.75rem;
+            border: 1px solid #e2e8f0;
+            background: white;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85rem;
+        }
+        .pagination button:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .episode-item {
+            padding: 0.6rem;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-bottom: 0.3rem;
+            background: #f1f5f9;
+            border-left: 3px solid transparent;
+            font-size: 0.9rem;
+            position: relative;
+        }
+        .episode-item:hover { background: #e0e7ff; border-left-color: #4f46e5; }
+        .episode-item.active { 
+            background: #e0e7ff; 
+            border-left-color: #4f46e5; 
+            font-weight: bold;
+        }
+        .episode-item .status {
+            position: absolute;
+            right: 8px;
+            font-size: 0.75rem;
+        }
+        .episode-item .status.has-content { color: #10b981; }
+        .level-badge { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; }
+        .level-badge.blue { background: #3b82f6; }
+        .level-badge.green { background: #10b981; }
+        .level-badge.red { background: #ef4444; }
+        .page-info { text-align: center; font-size: 0.75rem; color: #64748b; padding: 0.5rem; }
+        
+        /* 中间视频区 */
+        .video-section {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .video-box {
+            background: #000;
+            border-radius: 12px;
+            aspect-ratio: 16/9;
+            position: relative;
+            overflow: hidden;
+        }
+        .video-box iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        .video-placeholder {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            background: linear-gradient(135deg, #1e293b 0%, #334155 100%);
+            color: #94a3b8;
+            flex-direction: column;
+        }
+        
+        .current-info {
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .current-info h2 { 
+            color: #4f46e5; 
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .current-info .subtitle {
+            color: #64748b;
+            font-size: 0.9rem;
+            margin-bottom: 1rem;
+        }
+        
+        /* 当前期听写区 */
+        .dictation-area {
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .toolbar {
+            display: flex;
+            gap: 0.5rem;
+            margin-bottom: 0.75rem;
+            flex-wrap: wrap;
+        }
+        .tool-btn {
+            padding: 0.5rem 1rem;
+            border: 1px solid #e2e8f0;
+            background: white;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 0.9rem;
+        }
+        .tool-btn.primary { background: #4f46e5; color: white; border-color: #4f46e5; }
+        .tool-btn.success { background: #10b981; color: white; border-color: #10b981; }
+        
+        .hint-box {
+            background: #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 0.75rem;
+            margin-bottom: 0.75rem;
+            border-radius: 6px;
+            display: none;
+        }
+        .hint-box.show { display: block; }
+        .hint-box h4 { color: #92400e; margin-bottom: 0.25rem; font-size: 0.9rem; }
+        .hint-box p { color: #78350f; font-family: monospace; font-size: 0.95rem; }
+        
+        textarea {
+            width: 100%;
+            min-height: 120px;
+            padding: 0.75rem;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-family: inherit;
+            resize: vertical;
+        }
+        textarea:focus {
+            outline: none;
+            border-color: #4f46e5;
+        }
+        
+        /* 右侧上一期对照区 */
+        .review-section {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .review-card {
+            background: white;
+            padding: 1rem;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            border-top: 4px solid #10b981;
+        }
+        .review-card h3 {
+            color: #10b981;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            font-size: 1.1rem;
+        }
+        .review-card .empty-state {
+            color: #94a3b8;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        
+        .comparison-area {
+            margin-bottom: 1rem;
+        }
+        .comparison-area label {
+            display: block;
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 0.25rem;
+            font-weight: 500;
+        }
+        .comparison-area textarea {
+            min-height: 100px;
+            background: #f8fafc;
+            font-size: 0.95rem;
+        }
+        .comparison-area textarea.your-answer {
+            background: #eff6ff;
+            border-color: #3b82f6;
+        }
+        .comparison-area textarea.correct-answer {
+            background: #f0fdf4;
+            border-color: #10b981;
+        }
+        
+        .diff-box {
+            background: #f8fafc;
+            padding: 0.75rem;
+            border-radius: 6px;
+            margin-top: 0.75rem;
+        }
+        .diff-box h4 {
+            font-size: 0.85rem;
+            color: #64748b;
+            margin-bottom: 0.5rem;
+        }
+        .diff-item {
+            font-size: 0.85rem;
+            padding: 0.25rem 0;
+            border-bottom: 1px dashed #e2e8f0;
+        }
+        .diff-item:last-child { border-bottom: none; }
+        .diff-item .wrong { color: #ef4444; text-decoration: line-through; }
+        .diff-item .correct { color: #10b981; }
+        
+        .stats-bar {
+            display: flex;
+            gap: 1rem;
+            padding: 0.75rem;
+            background: #f1f5f9;
+            border-radius: 8px;
+            margin-top: 0.75rem;
+            font-size: 0.85rem;
+        }
+        .stats-bar .stat { display: flex; align-items: center; gap: 0.25rem; }
+        .stats-bar .stat .label { color: #64748b; }
+        .stats-bar .stat .value { font-weight: bold; color: #1e293b; }
+        
+        .nav-tip {
+            background: #e0e7ff;
+            padding: 0.75rem;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            color: #4338ca;
+        }
+        .nav-tip strong { display: block; margin-bottom: 0.25rem; }
+        
+        /* 响应式 */
+        @media (max-width: 1200px) {
+            .layout { grid-template-columns: 260px 1fr; }
+            .review-section { display: none; }
+        }
+        @media (max-width: 768px) {
+            .layout { grid-template-columns: 1fr; }
+            .sidebar { max-height: 300px; }
+        }
+    </style>
+</head>
+<body>
+    <header class="header">
+        <h1>🎧 Daily Dictation - 答案对照版</h1>
+        <p>做第 N 期听写时，对照第 N-1 期的答案 | 共 400 期</p>
+    </header>
+
+    <main class="main-content">
+        <div class="layout">
+            <!-- 左侧期数列表 -->
+            <aside class="sidebar">
+                <div class="filter">
+                    <select id="level-filter" onchange="resetAndRender()">
+                        <option value="all">全部难度</option>
+                        <option value="blue">🟦 初级</option>
+                        <option value="green">🟩 中级</option>
+                        <option value="red">🟥 高级</option>
+                    </select>
+                </div>
+                <div class="pagination">
+                    <button onclick="prevPage()" id="prev-btn">上一页</button>
+                    <button onclick="nextPage()" id="next-btn">下一页</button>
+                </div>
+                <div id="episode-list"></div>
+                <div class="page-info" id="page-info"></div>
+            </aside>
+
+            <!-- 中间：当前期视频和听写 -->
+            <section class="video-section">
+                <div class="video-box" id="video-container">
+                    <div class="video-placeholder">
+                        <p style="font-size: 3rem; margin-bottom: 1rem;">🎬</p>
+                        <p>请从左侧选择一期开始听写</p>
+                    </div>
+                </div>
+                
+                <div class="current-info" id="current-info">
+                    <h2>📍 第 <span id="current-num">-</span> 期听写</h2>
+                    <p class="subtitle" id="current-subtitle">选择期数后开始听写</p>
+                </div>
+
+                <div class="dictation-area" id="dictation-area" style="display: none;">
+                    <div class="toolbar">
+                        <button class="tool-btn" onclick="toggleHint()">💡 首字母提示</button>
+                        <button class="tool-btn" onclick="clearCurrent()">🗑️ 清空</button>
+                        <button class="tool-btn primary" onclick="saveCurrent()">💾 保存</button>
+                        <button class="tool-btn success" onclick="goToNext()">下一期 →</button>
+                    </div>
+                    
+                    <div class="hint-box" id="hint-box">
+                        <h4>首字母提示（第 <span id="hint-num">-</span> 期）：</h4>
+                        <p id="hint-text"></p>
+                    </div>
+                    
+                    <label style="display: block; margin-bottom: 0.5rem; color: #64748b; font-size: 0.9rem;">
+                        我的听写（第 <span id="textarea-num">-</span> 期）：
+                    </label>
+                    <textarea id="current-text" placeholder="请听视频内容，在此处输入听写..."></textarea>
+                </div>
+                
+                <div class="nav-tip" id="nav-tip" style="display: none;">
+                    <strong>💡 学习流程提示：</strong>
+                    <span id="tip-text"></span>
+                </div>
+            </section>
+
+            <!-- 右侧：上一期答案对照 -->
+            <aside class="review-section" id="review-section">
+                <div class="review-card" id="review-card">
+                    <h3>✅ 第 <span id="review-num">-</span> 期答案对照</h3>
+                    <div id="review-content">
+                        <div class="empty-state">
+                            <p style="font-size: 2rem; margin-bottom: 0.5rem;">📝</p>
+                            <p>选择期数后，这里会显示上一期的听写内容和答案对照</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="review-card" style="border-top-color: #f59e0b;">
+                    <h3 style="color: #f59e0b;">📊 学习统计</h3>
+                    <div id="progress-stats">
+                        <p style="color: #64748b; text-align: center; padding: 1rem;">
+                            完成听写后会显示进度统计
+                        </p>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <script src="js/data_complete_hints.js"></script>
+    <script>
+        // 全局状态
+        let currentEpisode = null;
+        let previousEpisode = null;
+        let filteredEpisodes = [];
+        let currentPage = 1;
+        const PAGE_SIZE = 20;
+        
+        // 初始化
+        document.addEventListener('DOMContentLoaded', () => {
+            filteredEpisodes = DictationData.episodes;
+            renderList();
+            updateProgress();
+        });
+        
+        // 渲染列表
+        function renderList() {
+            const list = document.getElementById('episode-list');
+            const start = (currentPage - 1) * PAGE_SIZE;
+            const end = start + PAGE_SIZE;
+            const pageEpisodes = filteredEpisodes.slice(start, end);
+            
+            list.innerHTML = pageEpisodes.map(ep => {
+                const saved = getDictation(ep.id);
+                const hasContent = saved && saved.content;
+                const isCurrent = currentEpisode && currentEpisode.id === ep.id;
+                return `
+                    <div class="episode-item ${isCurrent ? 'active' : ''}" 
+                         data-id="${ep.id}" 
+                         onclick="selectEpisode(${ep.id})">
+                        <span class="level-badge ${ep.level}"></span>
+                        DD${ep.id}
+                        <span class="status ${hasContent ? 'has-content' : ''}">
+                            ${hasContent ? '✓' : ''}
+                        </span>
+                    </div>
+                `;
+            }).join('');
+            
+            document.getElementById('page-info').textContent = 
+                `${start + 1}-${Math.min(end, filteredEpisodes.length)} / ${filteredEpisodes.length} 期`;
+            document.getElementById('prev-btn').disabled = currentPage === 1;
+            document.getElementById('next-btn').disabled = end >= filteredEpisodes.length;
+        }
+        
+        // 选择期数
+        function selectEpisode(id) {
+            currentEpisode = DictationData.episodes.find(ep => ep.id === id);
+            previousEpisode = id > 1 ? DictationData.episodes.find(ep => ep.id === id - 1) : null;
+            
+            // 更新列表选中状态
+            document.querySelectorAll('.episode-item').forEach(el => {
+                el.classList.toggle('active', parseInt(el.dataset.id) === id);
+            });
+            
+            // 加载视频
+            loadVideo();
+            
+            // 更新当前期信息
+            document.getElementById('current-num').textContent = currentEpisode.id;
+            document.getElementById('current-subtitle').textContent = 
+                `难度: ${getLevelText(currentEpisode.level)} | 提示: ${currentEpisode.hint ? '有' : '无'}`;
+            
+            // 显示听写区
+            document.getElementById('dictation-area').style.display = 'block';
+            
+            // 加载当前期听写内容
+            const saved = getDictation(currentEpisode.id);
+            document.getElementById('current-text').value = saved ? saved.content : '';
+            document.getElementById('textarea-num').textContent = currentEpisode.id;
+            
+            // 更新提示
+            document.getElementById('hint-num').textContent = currentEpisode.id;
+            document.getElementById('hint-text').textContent = currentEpisode.hint || '暂无提示';
+            document.getElementById('hint-box').classList.remove('show');
+            
+            // 加载上一期答案对照
+            loadReviewSection();
+            
+            // 更新提示
+            updateNavTip();
+        }
+        
+        // 加载视频
+        function loadVideo() {
+            const container = document.getElementById('video-container');
+            const biliUrl = `https://player.bilibili.com/player.html?bvid=${currentEpisode.bvid}&page=${currentEpisode.page}&high_quality=1&danmaku=0`;
+            container.innerHTML = `
+                <iframe src="${biliUrl}" title="DD${currentEpisode.id}" allowfullscreen></iframe>
+            `;
+        }
+        
+        // 加载答案对照区
+        function loadReviewSection() {
+            const reviewContent = document.getElementById('review-content');
+            
+            if (!previousEpisode) {
+                reviewContent.innerHTML = `
+                    <div class="empty-state">
+                        <p style="font-size: 2rem; margin-bottom: 0.5rem;">🎉</p>
+                        <p>这是第1期，没有上一期可以对照</p>
+                        <p style="font-size: 0.85rem; margin-top: 0.5rem;">从第2期开始会显示上一期的答案对照</p>
+                    </div>
+                `;
+                document.getElementById('review-num').textContent = '-';
+                return;
+            }
+            
+            document.getElementById('review-num').textContent = previousEpisode.id;
+            
+            const prevSaved = getDictation(previousEpisode.id);
+            const yourAnswer = prevSaved ? prevSaved.content : '';
+            
+            reviewContent.innerHTML = `
+                <div class="comparison-area">
+                    <label>我的听写（第 ${previousEpisode.id} 期）：</label>
+                    <textarea class="your-answer" readonly>${yourAnswer || '（未填写）'}</textarea>
+                </div>
+                <div class="comparison-area">
+                    <label>正确答案 / 参考文本：</label>
+                    <textarea class="correct-answer" id="correct-answer" placeholder="在此处输入第 ${previousEpisode.id} 期的正确答案，用于对照..."></textarea>
+                </div>
+                <div class="toolbar" style="margin-top: 0.5rem;">
+                    <button class="tool-btn" onclick="saveCorrectAnswer()">💾 保存正确答案</button>
+                    <button class="tool-btn" onclick="compareAnswers()">🔍 对比差异</button>
+                </div>
+                <div id="diff-result"></div>
+            `;
+            
+            // 加载已保存的正确答案
+            const correctSaved = localStorage.getItem(`dd_correct_${previousEpisode.id}`);
+            if (correctSaved) {
+                document.getElementById('correct-answer').value = correctSaved;
+            }
+        }
+        
+        // 保存正确答案
+        function saveCorrectAnswer() {
+            if (!previousEpisode) return;
+            const correctText = document.getElementById('correct-answer').value.trim();
+            if (!correctText) {
+                alert('请输入正确答案');
+                return;
+            }
+            localStorage.setItem(`dd_correct_${previousEpisode.id}`, correctText);
+            alert(`第 ${previousEpisode.id} 期的正确答案已保存！`);
+        }
+        
+        // 对比答案
+        function compareAnswers() {
+            if (!previousEpisode) return;
+            const yourAnswer = getDictation(previousEpisode.id)?.content || '';
+            const correctAnswer = document.getElementById('correct-answer').value.trim();
+            
+            if (!yourAnswer) {
+                alert('你还没有填写第 ' + previousEpisode.id + ' 期的听写');
+                return;
+            }
+            if (!correctAnswer) {
+                alert('请先输入正确答案');
+                return;
+            }
+            
+            // 简单的对比（可以改进为更复杂的算法）
+            const yourWords = yourAnswer.toLowerCase().split(/\s+/);
+            const correctWords = correctAnswer.toLowerCase().split(/\s+/);
+            
+            let correctCount = 0;
+            const minLen = Math.min(yourWords.length, correctWords.length);
+            
+            for (let i = 0; i < minLen; i++) {
+                if (yourWords[i] === correctWords[i]) {
+                    correctCount++;
+                }
+            }
+            
+            const accuracy = Math.round((correctCount / correctWords.length) * 100);
+            
+            document.getElementById('diff-result').innerHTML = `
+                <div class="stats-bar">
+                    <div class="stat">
+                        <span class="label">正确率：</span>
+                        <span class="value" style="color: ${accuracy >= 80 ? '#10b981' : accuracy >= 60 ? '#f59e0b' : '#ef4444'}">${accuracy}%</span>
+                    </div>
+                    <div class="stat">
+                        <span class="label">正确词数：</span>
+                        <span class="value">${correctCount}/${correctWords.length}</span>
+                    </div>
+                </div>
+            `;
+        }
+        
+        // 更新导航提示
+        function updateNavTip() {
+            const tip = document.getElementById('nav-tip');
+            const tipText = document.getElementById('tip-text');
+            
+            if (!currentEpisode) {
+                tip.style.display = 'none';
+                return;
+            }
+            
+            tip.style.display = 'block';
+            
+            if (currentEpisode.id === 1) {
+                tipText.textContent = '这是第1期，直接看视频做听写即可。保存后点击"下一期"继续。';
+            } else {
+                tipText.textContent = `当前视频是第 ${currentEpisode.id} 期（公布第 ${currentEpisode.id - 1} 期答案）。请在左侧输入当前期的听写，右侧对照第 ${currentEpisode.id - 1} 期的答案。`;
+            }
+        }
+        
+        // 工具函数
+        function getDictation(id) {
+            try {
+                return JSON.parse(localStorage.getItem(`dd_dictation_${id}`));
+            } catch (e) {
+                return null;
+            }
+        }
+        
+        function saveDictation(id, content) {
+            localStorage.setItem(`dd_dictation_${id}`, JSON.stringify({
+                content: content,
+                time: new Date().toISOString()
+            }));
+        }
+        
+        function getLevelText(level) {
+            const map = { blue: '初级', green: '中级', red: '高级' };
+            return map[level] || level;
+        }
+        
+        // 交互功能
+        function toggleHint() {
+            document.getElementById('hint-box').classList.toggle('show');
+        }
+        
+        function clearCurrent() {
+            if (confirm('确定清空当前听写内容吗？')) {
+                document.getElementById('current-text').value = '';
+            }
+        }
+        
+        function saveCurrent() {
+            if (!currentEpisode) return;
+            const content = document.getElementById('current-text').value.trim();
+            saveDictation(currentEpisode.id, content);
+            alert(`第 ${currentEpisode.id} 期听写已保存！`);
+            renderList(); // 更新列表状态
+            updateProgress();
+        }
+        
+        function goToNext() {
+            if (!currentEpisode) return;
+            const nextId = currentEpisode.id + 1;
+            if (nextId <= 400) {
+                selectEpisode(nextId);
+                // 滚动到视频区域
+                document.getElementById('video-container').scrollIntoView({ behavior: 'smooth' });
+            } else {
+                alert('已经是最后一期了！');
+            }
+        }
+        
+        // 分页
+        function resetAndRender() {
+            currentPage = 1;
+            const filter = document.getElementById('level-filter').value;
+            filteredEpisodes = filter === 'all' 
+                ? DictationData.episodes 
+                : DictationData.episodes.filter(ep => ep.level === filter);
+            renderList();
+        }
+        
+        function prevPage() {
+            if (currentPage > 1) {
+                currentPage--;
+                renderList();
+            }
+        }
+        
+        function nextPage() {
+            const maxPage = Math.ceil(filteredEpisodes.length / PAGE_SIZE);
+            if (currentPage < maxPage) {
+                currentPage++;
+                renderList();
+            }
+        }
+        
+        // 更新进度统计
+        function updateProgress() {
+            let completed = 0;
+            for (let i = 1; i <= 400; i++) {
+                if (getDictation(i)?.content) completed++;
+            }
+            
+            const accuracy = {};
+            for (let i = 1; i <= 400; i++) {
+                const correct = localStorage.getItem(`dd_correct_${i}`);
+                if (correct) accuracy[i] = true;
+            }
+            
+            document.getElementById('progress-stats').innerHTML = `
+                <div style="padding: 1rem;">
+                    <div style="margin-bottom: 1rem;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span>完成听写</span>
+                            <strong>${completed}/400 期</strong>
+                        </div>
+                        <div style="background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden;">
+                            <div style="background: #4f46e5; height: 100%; width: ${(completed/400)*100}%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+                            <span>已对照答案</span>
+                            <strong>${Object.keys(accuracy).length}/400 期</strong>
+                        </div>
+                        <div style="background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden;">
+                            <div style="background: #10b981; height: 100%; width: ${(Object.keys(accuracy).length/400)*100}%"></div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+        
+        // 自动保存（每30秒）
+        setInterval(() => {
+            if (currentEpisode && document.getElementById('current-text').value.trim()) {
+                saveDictation(currentEpisode.id, document.getElementById('current-text').value.trim());
+                console.log('自动保存完成');
+            }
+        }, 30000);
+    </script>
+</body>
+</html>
