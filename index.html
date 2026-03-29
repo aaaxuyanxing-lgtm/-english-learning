@@ -372,6 +372,24 @@
         }
         .nav-tip strong { display: block; margin-bottom: 0.25rem; }
         
+        /* 外部链接按钮 */
+        .external-link-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1rem;
+            background: #00a1d6;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            margin-top: 0.5rem;
+            transition: all 0.2s;
+        }
+        .external-link-btn:hover {
+            background: #0084b0;
+        }
+        
         /* ============ EE 表达卡片 ============ */
         .expression-card {
             background: linear-gradient(135deg, #e0e7ff 0%, #c7d2fe 100%);
@@ -668,9 +686,27 @@
             
             // 加载视频
             const videoBox = document.getElementById('dd-video');
+            // 使用p参数替代page，移动端兼容性更好
+            const biliUrl = `https://player.bilibili.com/player.html?bvid=${ddEpisode.bvid}&p=${ddEpisode.page}&high_quality=1&danmaku=0&as_wide=1&t=0`;
+            const directUrl = `https://www.bilibili.com/video/${ddEpisode.bvid}?p=${ddEpisode.page}`;
             videoBox.innerHTML = `
-                <iframe src="https://player.bilibili.com/player.html?bvid=${ddEpisode.bvid}&page=${ddEpisode.page}&high_quality=1&danmaku=0" 
-                        allowfullscreen></iframe>
+                <iframe src="${biliUrl}" 
+                        allowfullscreen 
+                        scrolling="no" 
+                        frameborder="0"
+                        style="width:100%;height:100%;">
+                </iframe>
+            `;
+            
+            // 添加跳转链接（如果嵌入播放有问题）
+            const infoCard = document.getElementById('dd-info');
+            infoCard.innerHTML += `
+                <div style="margin-top: 0.75rem;">
+                    <a href="${directUrl}" target="_blank" class="external-link-btn">
+                        ▶️ 在B站App中打开第${ddEpisode.id}期
+                    </a>
+                    <span style="font-size: 0.8rem; color: #64748b; margin-left: 0.5rem;">（如果视频不对点这里）</span>
+                </div>
             `;
             
             // 更新信息
@@ -837,14 +873,27 @@
                 el.classList.toggle('active', parseInt(el.dataset.id) === id);
             });
             
+            // 使用p参数替代page，移动端兼容性更好
+            const eeBiliUrl = `https://player.bilibili.com/player.html?bvid=${eeEpisode.bvid}&p=${eeEpisode.page}&high_quality=1&danmaku=0&as_wide=1&t=0`;
             document.getElementById('ee-video').innerHTML = `
-                <iframe src="https://player.bilibili.com/player.html?bvid=${eeEpisode.bvid}&page=${eeEpisode.page}&high_quality=1&danmaku=0" 
-                        allowfullscreen></iframe>
+                <iframe src="${eeBiliUrl}" 
+                        allowfullscreen 
+                        scrolling="no" 
+                        frameborder="0"
+                        style="width:100%;height:100%;">
+                </iframe>
             `;
             
+            // 添加跳转链接
+            const eeDirectUrl = `https://www.bilibili.com/video/${eeEpisode.bvid}?p=${eeEpisode.page}`;
             document.getElementById('ee-info').innerHTML = `
                 <h2>💬 E3 ${String(eeEpisode.id).padStart(4, '0')}</h2>
                 <p class="subtitle">${eeEpisode.expression} - ${eeEpisode.meaning}</p>
+                <div style="margin-top: 0.75rem;">
+                    <a href="${eeDirectUrl}" target="_blank" class="external-link-btn">
+                        ▶️ 在B站App中打开
+                    </a>
+                </div>
             `;
             
             document.getElementById('ee-workspace').style.display = 'block';
